@@ -47,6 +47,7 @@ const EventDetails = () => {
       padding: 30,
       fontFamily: "sans-serif",
     }}
+    className=".col-md"
     >
       
       {/* <Link to="/" style={{ marginBottom: 24, display: "inline-block" }}>← Back to Events</Link> */}
